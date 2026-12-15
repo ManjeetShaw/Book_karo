@@ -31,7 +31,8 @@ function AddEventFrom({ onAdded }) {
             <h2>Create Event</h2>
             <input placeholder="Title" value={title} onChange={(e) => setTitle(e.target.value)} />
             <input placeholder="Date (e.g. 10 Apr 2027)" value={date} onChange={(e) => setDate(e.target.value)} />
-            
+             <input placeholder="Location" value={location} onChange={(e) => setLocation(e.target.value)} />            
+
         </form>
     )
 }
