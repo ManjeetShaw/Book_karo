@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import EventCard from "./components/EventCard";
 import SearchBar from "./components/SeacrhBar";
+import AddEventForm from "./components/AddEventForm";
 
 
 function App() {
@@ -32,6 +33,7 @@ function App() {
 
       <main>
         <SearchBar value={search} onChange={setSearch}/>
+        <AddEventForm onAdded={(newEvent) => setEvents([...events, newEvent])} />
         <section className="events">
           <h2>Upcoming Events</h2>
 
