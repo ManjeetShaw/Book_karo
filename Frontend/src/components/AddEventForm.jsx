@@ -37,3 +37,5 @@ function AddEventFrom({ onAdded }) {
         </form>
     );
 }
+
+export default AddEventForm;
